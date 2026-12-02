@@ -7,7 +7,7 @@
 - Hobbies: Coding (obviously 😄) & Football - two passions that teach teamwork, strategy, and persistence.
   ## Contact 🤝
 - E-mail : aboubacarbane@gmail.com
-- Portfolio : aboubacarbane.ml
+- Portfolio : https://aboubacarbane.ml
   ### 🛠️ Languages & Tools 
 
 <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px;">
